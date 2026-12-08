@@ -592,8 +592,13 @@ Available addresses: ${Object.values(this.accounts).join(', ')}.`
     const isEip1559Fees: boolean = (Boolean(maxFee) && Boolean(maxPriorityFeePerGas) && Boolean(gas));
     const isLegacyFees: boolean = (Boolean(gasPrice) && Boolean(gas)) && !isEip1559Fees;
 
+    const hasCalldata =
+      typeof transaction.data === "string" &&
+      transaction.data !== "" &&
+      transaction.data.toLowerCase() !== "0x";
+
     const transactionArguments: TransactionRequest = {
-      operation: transaction.data ? TransactionOperation.ContractCall : TransactionOperation.Transfer,
+      operation: hasCalldata ? TransactionOperation.ContractCall : TransactionOperation.Transfer,
       assetId: this.assetId,
       source: {
         type: TransferPeerPathType.VaultAccount,
@@ -608,7 +613,7 @@ Available addresses: ${Object.values(this.accounts).join(', ')}.`
       note: this.note,
       externalTxId: !this.externalTxId ? undefined : (typeof this.externalTxId == 'function' ? this.externalTxId() : this.externalTxId),
       amount: formatEther(transaction.value?.toString() || "0"),
-      extraParameters: transaction.data ? {
+      extraParameters: hasCalldata ? {
         contractCallData: transaction.data
       } : undefined,
     }
