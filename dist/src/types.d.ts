@@ -76,6 +76,7 @@ export declare enum ChainId {
     PLUME = 98866,
     SOPHON = 50104,
     ARC_TEST = 5042002,
+    ARC = 5042,
     ROBINHOOD = 4663,
     ADI_CHAIN = 36900,
     ADI_CHAIN_TEST = 99999

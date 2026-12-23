@@ -81,6 +81,7 @@ var ChainId;
     ChainId[ChainId["PLUME"] = 98866] = "PLUME";
     ChainId[ChainId["SOPHON"] = 50104] = "SOPHON";
     ChainId[ChainId["ARC_TEST"] = 5042002] = "ARC_TEST";
+    ChainId[ChainId["ARC"] = 5042] = "ARC";
     ChainId[ChainId["ROBINHOOD"] = 4663] = "ROBINHOOD";
     ChainId[ChainId["ADI_CHAIN"] = 36900] = "ADI_CHAIN";
     ChainId[ChainId["ADI_CHAIN_TEST"] = 99999] = "ADI_CHAIN_TEST";

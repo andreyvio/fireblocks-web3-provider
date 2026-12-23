@@ -80,6 +80,7 @@ exports.ASSETS = {
     [types_1.ChainId.PLUME]: { assetId: 'PLUME_PLUME', rpcUrl: "https://plume.drpc.org" },
     [types_1.ChainId.SOPHON]: { assetId: 'SOPHON', rpcUrl: "https://rpc.sophon.xyz" },
     [types_1.ChainId.ARC_TEST]: { assetId: 'ARC_TEST', rpcUrl: "https://rpc.testnet.arc.network" },
+    [types_1.ChainId.ARC]: { assetId: 'ARC', rpcUrl: "https://rpc.arc.network" },
     [types_1.ChainId.ROBINHOOD]: { assetId: 'ROBINHOOD', rpcUrl: "https://rpc.mainnet.chain.robinhood.com" },
     [types_1.ChainId.ADI_CHAIN]: { assetId: 'ADI_CHAIN', rpcUrl: "https://rpc.adifoundation.ai" },
     [types_1.ChainId.ADI_CHAIN_TEST]: { assetId: 'ADI_CHAIN_TEST', rpcUrl: "https://rpc.ab.testnet.adifoundation.ai" },
